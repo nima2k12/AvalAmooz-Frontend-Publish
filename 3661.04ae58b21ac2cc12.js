@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkapp=self.webpackChunkapp||[]).push([[3661],{83661:(o,t,e)=>{e.r(t),e.d(t,{MotionWeb:()=>n});var i=e(35646);class n extends i.Uw{constructor(){super(),this.registerWindowListener("devicemotion","accel"),this.registerWindowListener("deviceorientation","orientation")}}}}]);
