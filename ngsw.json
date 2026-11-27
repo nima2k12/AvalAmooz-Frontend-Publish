@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1795744184276,
+  "timestamp": 1795744576796,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -13,12 +13,12 @@
       "urls": [
         "/favicon.ico",
         "/index.html",
-        "/main.bbf703dfcd5dac18.js",
+        "/main.da08a3ececada3d6.js",
         "/manifest.webmanifest",
         "/polyfills-core-js.c324f8407133b54b.js",
         "/polyfills-dom.92b0659b9c857250.js",
         "/polyfills.02c020bcbbf98e50.js",
-        "/runtime.e112f4cbf6b39bd1.js",
+        "/runtime.98c0c91b799dc609.js",
         "/styles.8aecdeb2abdd791a.css"
       ],
       "patterns": []
@@ -162,7 +162,7 @@
         "/5417.b89dec7b74f406ae.js",
         "/5458.0e0e50d0d4af3868.js",
         "/5495.56d84b22a34e03fa.js",
-        "/5523.95f544acaa7951e1.js",
+        "/5523.8f525384f06137c2.js",
         "/5555.21f7bac235a009dd.js",
         "/5562.183d96fb1e4f783f.js",
         "/5613.27b8413cc2f397d4.js",
@@ -2055,7 +2055,7 @@
     "/5417.b89dec7b74f406ae.js": "7084550b3703f93ea172d40b6c654851f2c3ae5f",
     "/5458.0e0e50d0d4af3868.js": "d203e710ccb10078eaef8251eac90f9388d2beb4",
     "/5495.56d84b22a34e03fa.js": "3b028e992e0129ed5a7cf49e052aca5f582d0a83",
-    "/5523.95f544acaa7951e1.js": "c40b244d77051bde24b6d10b8a3155090f2255f2",
+    "/5523.8f525384f06137c2.js": "cc75a56d5b91444d1595ed2b6aa01e99405a4da1",
     "/5555.21f7bac235a009dd.js": "17f20bc09f042417ad7d3350c6b5ad33d633ddd9",
     "/5562.183d96fb1e4f783f.js": "7e439e5d0776201904fd85cf47ce7d8beb43622b",
     "/5613.27b8413cc2f397d4.js": "0531098488f6fb2841f2a05a858477dfb92ae8da",
@@ -3698,13 +3698,13 @@
     "/assets/shapes.svg": "638f87e27e6fc7ddfd6e6b262ea70d690f6c7011",
     "/common.9340a9f63e19cdf1.js": "baee5dc63708cbc171df28cf9d9e19ea3c331adf",
     "/favicon.ico": "3e1a3a18eebf82cf23e7d4a4a7adeebc01e816de",
-    "/index.html": "aae445ebe30aca4468dd82a2984f23562f2e61eb",
-    "/main.bbf703dfcd5dac18.js": "6a558ffd6fe5d5b4fb3f5c37ea2fcf2521d699a0",
+    "/index.html": "c2f766404f0d61f8ff5a5a41fec3811b89b6686c",
+    "/main.da08a3ececada3d6.js": "06d606d9015b6207a4580732350c791c471e2459",
     "/manifest.webmanifest": "00f43cb8be945352ffe4b33557b3d9a67fcc5aa5",
     "/polyfills-core-js.c324f8407133b54b.js": "6623b46723fc4f9a4919af18f0f05f174f02ee45",
     "/polyfills-dom.92b0659b9c857250.js": "9737e4b66e6921e9b001daeefdeb6ff3a0e50404",
     "/polyfills.02c020bcbbf98e50.js": "271376146965b494ad2ab0cc667cd76d7269e2c8",
-    "/runtime.e112f4cbf6b39bd1.js": "0b83e2a4cff46e3f68baf67418a0e52e67f819fc",
+    "/runtime.98c0c91b799dc609.js": "868d36155d9653d46f1eedeb1696a46342ed61d8",
     "/styles.8aecdeb2abdd791a.css": "00ae7c8ade6823668c2987d078771389fa4429c7"
   },
   "navigationUrls": [
@@ -3727,6 +3727,6 @@
   ],
   "navigationRequestStrategy": "performance",
   "appData": {
-    "version": "1.2.7"
+    "version": "1.2.8"
   }
 }
