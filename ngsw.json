@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1797550897907,
+  "timestamp": 1797551416202,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -13,12 +13,12 @@
       "urls": [
         "/favicon.ico",
         "/index.html",
-        "/main.b3596a19e9f54b8f.js",
+        "/main.c9ef8aaf7b81bf3d.js",
         "/manifest.webmanifest",
         "/polyfills-core-js.a933e20999f14839.js",
         "/polyfills-dom.2a3c33d221db03fd.js",
         "/polyfills.2da582de7b2349a0.js",
-        "/runtime.40078f542b23e1e1.js",
+        "/runtime.62ab6f84bdcbe3dc.js",
         "/styles.8aecdeb2abdd791a.css"
       ],
       "patterns": []
@@ -163,7 +163,7 @@
         "/5170.fc46ad544186a406.js",
         "/523.ca0ca780ce015a9d.js",
         "/524.7092a5f87a34eee0.js",
-        "/5265.2558704a4aaebe76.js",
+        "/5265.68999713be82b84d.js",
         "/53.0354021aa666b506.js",
         "/5349.7f446ccb76c8da8e.js",
         "/5408.53ea3baa39b8145f.js",
@@ -224,7 +224,7 @@
         "/710.cd671327d8001e21.js",
         "/7109.88c25e925cb7d09c.js",
         "/7118.5208f6539168ee45.js",
-        "/7163.8e229510f47b31e2.js",
+        "/7163.042912b4ed66af75.js",
         "/7214.ff545e47a726da0c.js",
         "/7238.25c72a27ac35dd0a.js",
         "/7240.fdfaa51dfd1a3362.js",
@@ -1840,7 +1840,6 @@
     {
       "name": "HomeProducts",
       "patterns": [
-        "http:\\/\\/localhost:5100\\/api\\/Product\\/GetHomeNewProducts",
         "http:\\/\\/localhost:5100\\/api\\/Product\\/GetHomeTopViewedProducts",
         "http:\\/\\/localhost:5100\\/api\\/Product\\/GetHomeOffPricedProducts"
       ],
@@ -2057,7 +2056,7 @@
     "/5170.fc46ad544186a406.js": "e5a9ba8441d1c2101c99e0d155c59a3d178482e6",
     "/523.ca0ca780ce015a9d.js": "fc04ccf7355372bf2c4e347bcaa94614efa1c2b3",
     "/524.7092a5f87a34eee0.js": "ae2cec67fce48e331c07a3f1ed8245c2fc576c55",
-    "/5265.2558704a4aaebe76.js": "6ebfd58f9bccdbfcc79150dee85b62125105d5d0",
+    "/5265.68999713be82b84d.js": "d17335c45626c548e1fe6cb62dce69b02f4db435",
     "/53.0354021aa666b506.js": "d2255782af22b76ee4cba7f1f5f1476bb3827f25",
     "/5349.7f446ccb76c8da8e.js": "cb6c5d20cb353d3a07316c05315ce2083e2752d4",
     "/5408.53ea3baa39b8145f.js": "b3e1f9598ed24b1d1ebefa226684ae660e4b52b7",
@@ -2118,7 +2117,7 @@
     "/710.cd671327d8001e21.js": "c6b51bba8c2c0c1e35375b1b054273323c0cfdf6",
     "/7109.88c25e925cb7d09c.js": "9eae62b404bf909f3664d06f37dceb979a397148",
     "/7118.5208f6539168ee45.js": "4d84b346b9430dedb3112af91e5c8139b856504c",
-    "/7163.8e229510f47b31e2.js": "4d55438b11be880cb461217e39e9490da61fe5db",
+    "/7163.042912b4ed66af75.js": "c0efe3933b5edd3bdfc71e7960bc22c88087e9f2",
     "/7214.ff545e47a726da0c.js": "2fe22aa7f9f87fcf82e8bb96373f686edbb47db1",
     "/7238.25c72a27ac35dd0a.js": "806947826c42f396ebc1959cb71dbe827365ea9f",
     "/7240.fdfaa51dfd1a3362.js": "e63b81ddb7af9c09049e338d077967913fe22360",
@@ -3700,13 +3699,13 @@
     "/assets/shapes.svg": "638f87e27e6fc7ddfd6e6b262ea70d690f6c7011",
     "/common.05f65ea1f88f739d.js": "481a6976efcad44db1ba21ba5e8333aa664558bc",
     "/favicon.ico": "3e1a3a18eebf82cf23e7d4a4a7adeebc01e816de",
-    "/index.html": "90dbe410ee8f8253216a2cfc88519e12629bb346",
-    "/main.b3596a19e9f54b8f.js": "023724700649ad0a1a1088d1647c80236dfb8f01",
+    "/index.html": "eb331a76d9d86e4314581710bb1cffffb7172b2b",
+    "/main.c9ef8aaf7b81bf3d.js": "47524eafd7fb2780ce899f34314862dce1cee775",
     "/manifest.webmanifest": "00f43cb8be945352ffe4b33557b3d9a67fcc5aa5",
     "/polyfills-core-js.a933e20999f14839.js": "8f84cca0081b1c814c853b829e49f3a735de479f",
     "/polyfills-dom.2a3c33d221db03fd.js": "b150938c636b3ac473fd5473836a769febe48057",
     "/polyfills.2da582de7b2349a0.js": "de95d74b3c5ad8d6b2a41aab441fa40304ed8d3d",
-    "/runtime.40078f542b23e1e1.js": "9bff1368f60f04a985953b615f0a4e3d2da2f88d",
+    "/runtime.62ab6f84bdcbe3dc.js": "84f2ad0b61e4feb86b2c2971342e024b702ffe9e",
     "/styles.8aecdeb2abdd791a.css": "00ae7c8ade6823668c2987d078771389fa4429c7"
   },
   "navigationUrls": [
@@ -3729,6 +3728,6 @@
   ],
   "navigationRequestStrategy": "performance",
   "appData": {
-    "version": "1.2.10"
+    "version": "1.2.11"
   }
 }
