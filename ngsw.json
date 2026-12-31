@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798673082860,
+  "timestamp": 1798752161787,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -13,7 +13,7 @@
       "urls": [
         "/favicon.ico",
         "/index.html",
-        "/main.5be629d802141959.js",
+        "/main.181430569e2266c9.js",
         "/manifest.webmanifest",
         "/polyfills-core-js.a933e20999f14839.js",
         "/polyfills-dom.2a3c33d221db03fd.js",
@@ -3703,8 +3703,8 @@
     "/assets/shapes.svg": "638f87e27e6fc7ddfd6e6b262ea70d690f6c7011",
     "/common.7916665d7e379da8.js": "e36f6d01d676861dbcba91e8ba4780ef4c2df069",
     "/favicon.ico": "3e1a3a18eebf82cf23e7d4a4a7adeebc01e816de",
-    "/index.html": "fc7206c1c579674862d10dcce1180d794f8196ca",
-    "/main.5be629d802141959.js": "0be64340b8414a99b81b9eec0373afe7de4c62a5",
+    "/index.html": "033adbb5fbf6afac27c320bb242be45573ef354a",
+    "/main.181430569e2266c9.js": "d58e63d060fdf2cc05cf3215627e6a154361c076",
     "/manifest.webmanifest": "00f43cb8be945352ffe4b33557b3d9a67fcc5aa5",
     "/polyfills-core-js.a933e20999f14839.js": "8f84cca0081b1c814c853b829e49f3a735de479f",
     "/polyfills-dom.2a3c33d221db03fd.js": "b150938c636b3ac473fd5473836a769febe48057",
@@ -3732,6 +3732,6 @@
   ],
   "navigationRequestStrategy": "performance",
   "appData": {
-    "version": "1.3.0"
+    "version": "1.3.1"
   }
 }

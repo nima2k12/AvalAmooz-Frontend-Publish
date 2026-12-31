@@ -286,6 +286,8 @@ ionic-loader
 
 ionicons/components
 
+ionicons/icons
+
 mp4box
 BSD-3-Clause
 Copyright (c) 2012. Telecom ParisTech/TSI/MM/GPAC Cyril Concolato
